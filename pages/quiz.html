@@ -1,15 +1,86 @@
 <!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Quiz Web | Imen Mallouli</title><link rel="stylesheet" href="../css/style.css"><script src="../js/main.js" defer></script></head><body>
-<a class="skip-link" href="#contenu">Aller au contenu</a><header class="site-header"><div class="container header-inner"><a class="brand" href="../index.html"><span class="brand-mark">IM</span><span>Imen Mallouli<span class="brand-dot">.</span></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Ouvrir le menu">☰</button><nav id="navigation" class="nav" aria-label="Navigation principale"><a href="../index.html">Accueil</a><a href="parcours.html">Parcours</a><a href="competences.html">Compétences</a><a href="matieres.html">Matières &amp; projets</a><a href="experiences.html">Expériences</a><a href="activites.html">Activités</a><a class="active" href="quiz.html">Quiz</a><a href="contact.html">Contact</a><a href="temoignage.html">IIT</a></nav></div></header>
-<main id="contenu" class="container"><section class="page-hero"><p class="eyebrow">À VOUS DE JOUER</p><h1>Quiz : les bases du Web.</h1><p>Répondez aux 10 questions, puis validez pour obtenir votre note et les réponses correctes.</p></section><section class="content-section"><form id="quiz-form" class="panel quiz-form"><fieldset>
-<div class="question"><legend>1. Quelle balise représente l’en-tête visible d’une page ?</legend><label><input type="radio" name="q1" value="head"> &lt;head&gt;</label><label><input type="radio" name="q1" value="header"> &lt;header&gt;</label><label><input type="radio" name="q1" value="footer"> &lt;footer&gt;</label></div>
-<div class="question"><legend>2. Quel attribut indique la destination d’un lien ?</legend><label><input type="radio" name="q2" value="src"> src</label><label><input type="radio" name="q2" value="href"> href</label><label><input type="radio" name="q2" value="alt"> alt</label></div>
-<div class="question"><legend>3. Quelle balise contient le contenu principal ?</legend><label><input type="radio" name="q3" value="nav"> &lt;nav&gt;</label><label><input type="radio" name="q3" value="main"> &lt;main&gt;</label><label><input type="radio" name="q3" value="aside"> &lt;aside&gt;</label></div>
-<div class="question"><legend>4. Quelle propriété CSS règle la couleur du texte ?</legend><label><input type="radio" name="q4" value="font-size"> font-size</label><label><input type="radio" name="q4" value="color"> color</label><label><input type="radio" name="q4" value="background"> background</label></div>
-<div class="question"><legend>5. Quelle balise crée une liste non ordonnée ?</legend><label><input type="radio" name="q5" value="ol"> &lt;ol&gt;</label><label><input type="radio" name="q5" value="ul"> &lt;ul&gt;</label><label><input type="radio" name="q5" value="li"> &lt;li&gt;</label></div>
-<div class="question"><legend>6. Quelle balise crée un bouton ?</legend><label><input type="radio" name="q6" value="button"> &lt;button&gt;</label><label><input type="radio" name="q6" value="label"> &lt;label&gt;</label><label><input type="radio" name="q6" value="span"> &lt;span&gt;</label></div>
-<div class="question"><legend>7. Quel sélecteur cible la classe « carte » ?</legend><label><input type="radio" name="q7" value="#carte"> #carte</label><label><input type="radio" name="q7" value="carte"> carte</label><label><input type="radio" name="q7" value=".carte"> .carte</label></div>
-<div class="question"><legend>8. Quel attribut indique le fichier source d’une image ?</legend><label><input type="radio" name="q8" value="href"> href</label><label><input type="radio" name="q8" value="src"> src</label><label><input type="radio" name="q8" value="title"> title</label></div>
-<div class="question"><legend>9. Quel attribut donne un texte alternatif à une image ?</legend><label><input type="radio" name="q9" value="alt"> alt</label><label><input type="radio" name="q9" value="class"> class</label><label><input type="radio" name="q9" value="width"> width</label></div>
-<div class="question"><legend>10. Quelle méthode permet d’écouter un événement JavaScript ?</legend><label><input type="radio" name="q10" value="querySelector"> querySelector</label><label><input type="radio" name="q10" value="addEventListener"> addEventListener</label><label><input type="radio" name="q10" value="textContent"> textContent</label></div>
-</fieldset><button class="button" type="submit">Valider mes réponses <span aria-hidden="true">→</span></button><div id="quiz-result" class="quiz-result panel" role="status" aria-live="polite" tabindex="-1"></div></form></section></main>
-<footer class="site-footer"><div class="container footer-inner"><a class="brand" href="../index.html"><span class="brand-mark">IM</span><span>Imen Mallouli<span class="brand-dot">.</span></span></a><p>Quiz interactif en JavaScript.</p><span>© <span data-year></span> Imen Mallouli</span></div></footer></body></html>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+    <div class="container header-inner">
+        <a class="brand" href="../index.html">
+            <span class="brand-mark">IM</span>
+            <span>Imen Mallouli<span class="brand-dot">.</span></span></a>
+            <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Ouvrir le menu">☰</button>
+            <nav id="navigation" class="nav" aria-label="Navigation principale">
+                <a href="../index.html">Accueil</a>
+                <a href="parcours.html">Parcours</a>
+                <a href="competences.html">Compétences</a>
+                <a href="matieres.html">Matières &amp; projets</a>
+                <a href="experiences.html">Expériences</a>
+                <a href="activites.html">Activités</a>
+                <a class="active" href="quiz.html">Quiz</a>
+                <a href="contact.html">Contact</a>
+                <a href="temoignage.html">IIT</a></nav></div></header>
+<main id="contenu" class="container">
+    <section class="page-hero">
+        <p class="eyebrow">À VOUS DE JOUER</p>
+        <h1>Quiz : les bases du Web.</h1>
+        <p>Répondez aux 10 questions, puis validez pour obtenir votre note et les réponses correctes.</p></section>
+        <section class="content-section">
+            <form id="quiz-form" class="panel quiz-form"><fieldset>
+<div class="question">
+    <legend>1. Quelle balise représente l’en-tête visible d’une page ?</legend>
+    <label>
+        <input type="radio" name="q1" value="head"> &lt;head&gt;</label><label>
+            <input type="radio" name="q1" value="header"> &lt;header&gt;</label><label>
+                <input type="radio" name="q1" value="footer"> &lt;footer&gt;</label></div>
+<div class="question">
+    <legend>2. Quel attribut indique la destination d’un lien ?</legend>
+    <label><input type="radio" name="q2" value="src"> src</label>
+    <label><input type="radio" name="q2" value="href"> href</label>
+    <label><input type="radio" name="q2" value="alt"> alt</label></div>
+<div class="question">
+    <legend>3. Quelle balise contient le contenu principal ?</legend>
+    <label><input type="radio" name="q3" value="nav"> &lt;nav&gt;</label>
+    <label><input type="radio" name="q3" value="main"> &lt;main&gt;</label><label>
+        <input type="radio" name="q3" value="aside"> &lt;aside&gt;</label></div>
+<div class="question">
+    <legend>4. Quelle propriété CSS règle la couleur du texte ?</legend>
+    <label><input type="radio" name="q4" value="font-size"> font-size</label>
+    <label><input type="radio" name="q4" value="color"> color</label><label>
+        <input type="radio" name="q4" value="background"> background</label></div>
+<div class="question">
+    <legend>5. Quelle balise crée une liste non ordonnée ?</legend>
+    <label><input type="radio" name="q5" value="ol"> &lt;ol&gt;</label>
+    <label><input type="radio" name="q5" value="ul"> &lt;ul&gt;</label>
+    <label><input type="radio" name="q5" value="li"> &lt;li&gt;</label></div>
+<div class="question">
+    <legend>6. Quelle balise crée un bouton ?</legend>
+    <label><input type="radio" name="q6" value="button"> &lt;button&gt;</label>
+    <label><input type="radio" name="q6" value="label"> &lt;label&gt;</label>
+    <label><input type="radio" name="q6" value="span"> &lt;span&gt;</label></div>
+<div class="question">
+    <legend>7. Quel sélecteur cible la classe « carte » ?</legend>
+    <label><input type="radio" name="q7" value="#carte"> #carte</label>
+    <label><input type="radio" name="q7" value="carte"> carte</label>
+    <label><input type="radio" name="q7" value=".carte"> .carte</label></div>
+<div class="question">
+    <legend>8. Quel attribut indique le fichier source d’une image ?</legend>
+    <label><input type="radio" name="q8" value="href"> href</label>
+    <label><input type="radio" name="q8" value="src"> src</label><label>
+        <input type="radio" name="q8" value="title"> title</label></div>
+<div class="question">
+    <legend>9. Quel attribut donne un texte alternatif à une image ?</legend>
+    <label><input type="radio" name="q9" value="alt"> alt</label>
+    <label><input type="radio" name="q9" value="class"> class</label>
+    <label><input type="radio" name="q9" value="width"> width</label></div>
+<div class="question">
+    <legend>10. Quelle méthode permet d’écouter un événement JavaScript ?</legend>
+    <label><input type="radio" name="q10" value="querySelector"> querySelector</label>
+    <label><input type="radio" name="q10" value="addEventListener"> addEventListener</label>
+    <label><input type="radio" name="q10" value="textContent"> textContent</label></div>
+</fieldset>
+<button class="button" type="submit">Valider mes réponses <span aria-hidden="true">→</span></button>
+<div id="quiz-result" class="quiz-result panel" role="status" aria-live="polite" tabindex="-1"></div>
+</form></section></main>
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <a class="brand" href="../index.html">
+            <span class="brand-mark">IM</span>
+            <span>Imen Mallouli<span class="brand-dot">.</span></span></a>
+            <p>Quiz interactif en JavaScript.</p><span>© <span data-year></span> Imen Mallouli</span></div></footer></body></html>
